@@ -2812,6 +2812,10 @@ spec:
                     items:
                       type: string
                     type: array
+                  disabledPluginsList:
+                    items:
+                      type: string
+                    type: array
                   podSecurityContext:
                     description: Set security context for the dashboards pods
                     properties:

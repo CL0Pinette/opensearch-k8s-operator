@@ -147,13 +147,17 @@ func BuildMainCommand(installerBinary string, pluginsList []string, batchMode bo
 	return mainCommand
 }
 
-func BuildMainCommandOSD(installerBinary string, pluginsList []string, entrypoint string) []string {
+func BuildMainCommandOSD(installerBinary string, pluginsList []string, disabledPluginsList []string, entrypoint string) []string {
 	var mainCommand []string
 	mainCommand = append(mainCommand, "/bin/bash", "-c")
 
 	var com string
 	for _, plugin := range pluginsList {
 		com = com + installerBinary + " install" + " '" + strings.ReplaceAll(plugin, "'", "\\'") + "'"
+		com = com + " && "
+	}
+	for _, disabledPlugin := range disabledPluginsList {
+		com = com + installerBinary + " remove" + " '" + strings.ReplaceAll(disabledPlugin, "'", "\\'") + "'"
 		com = com + " && "
 	}
 	com = com + entrypoint

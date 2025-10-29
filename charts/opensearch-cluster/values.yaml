@@ -188,6 +188,9 @@ cluster:
     # -- List of dashboards plugins to install
     pluginsList: []
 
+    # -- List of dashboards plugins to uninstall
+    disabledPluginsList: []
+
     # -- dasboards pod security context configuration
     podSecurityContext: {}
 

@@ -282,6 +282,16 @@ dashboards:
     - sample-plugin-name
 ```
 
+To uninstall a plugin for opensearch dashboards add it to the list under `dashboards.disabledPluginsList`:
+
+```yaml
+dashboards:
+  enable: true
+  version: 2.4.1
+  disabledPluginsList:
+    - sample-plugin-name
+```
+
 To install a plugin for the bootstrap pod add it to the list under `bootstrap.pluginsList`:
 
 ```yaml

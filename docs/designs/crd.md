@@ -431,6 +431,13 @@ Dashboards defines Opensearch-Dashboard configuration and deployment
         <td>false</td>
         <td> [] </td>
       </tr><tr>
+      </tr><tr>
+        <td><b>disabledPluginsList</b></td>
+        <td>[]string</td>
+        <td>List of plugins that should be uninstalled for OpenSearch Dashboards at startup.</td>
+        <td>false</td>
+        <td> [] </td>
+      </tr><tr>
         <td><b>podSecurityContext</b></td>
         <td>*corev1.PodSecurityContext</td>
         <td>Set the security context for the dashboards pods.</td>
